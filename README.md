@@ -1,10 +1,10 @@
 # Multi-Pomodoro-Timer
 
-Multi Pomodoro Timer 🍅
+# Multi Pomodoro Timer 🍅
 A feature-rich, multi-tab Pomodoro timer application built with Python and Tkinter. Manage multiple timers simultaneously, apply the Pomodoro Technique with customizable intervals, and never lose your progress with automatic state persistence.
 
-Features
-🎯 Core Functionality
+# Features
+# 🎯 Core Functionality
 
 Multiple Independent Timers: Create unlimited timer tabs, each running independently with separate controls
 
@@ -14,7 +14,7 @@ Pause & Resume: Pause timers and resume from the exact same point without losing
 
 State Persistence: Automatically saves all timer states when closing the app and restores them on restart
 
-🍅 Pomodoro Technique
+# 🍅 Pomodoro Technique
 
 Quick Pomodoro Mode: Pre-configured 1-hour work sessions with automatic 15-minute breaks
 
@@ -24,7 +24,7 @@ Automatic Cycling: Seamlessly alternates between work sessions and breaks
 
 Smart Notifications: Audio alerts and popup messages when work/break periods complete
 
-🎨 User Interface
+# 🎨 User Interface
 
 Clean Tab Interface: Easy navigation between multiple timers using tab system
 
@@ -34,7 +34,7 @@ Status Indicators: Real-time status updates showing current timer state
 
 macOS Compatible: Full support for macOS with proper button rendering using ttk widgets
 
-🔊 Audio Alerts
+# 🔊 Audio Alerts
 
 Cross-Platform Sound: Platform-specific sound alerts (macOS uses system sounds, Windows uses beep)
 
@@ -42,14 +42,14 @@ Work Completion Alerts: Sound notification when work sessions finish
 
 Break End Alerts: Sound notification when break periods complete
 
-Requirements
+# Requirements
 Python 3.6 or higher
 
 Tkinter (usually comes pre-installed with Python)
 
 No external dependencies required
 
-Installation
+# Installation
 Clone this repository:
 
 bash
@@ -134,10 +134,10 @@ Suggest new features
 
 Submit pull requests
 
-License
+# License
 MIT License - feel free to use and modify as needed
 
-Acknowledgments
+# Acknowledgments
 Built following the Pomodoro Technique developed by Francesco Cirillo, designed to improve focus and productivity through timed work intervals.
 
 Happy Productivity! 🎯🍅
