@@ -1,5 +1,3 @@
-# Multi-Pomodoro-Timer
-
 # Multi Pomodoro Timer 🍅
 A feature-rich, multi-tab Pomodoro timer application built with Python and Tkinter. Manage multiple timers simultaneously, apply the Pomodoro Technique with customizable intervals, and never lose your progress with automatic state persistence.
 
